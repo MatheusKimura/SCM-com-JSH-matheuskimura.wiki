@@ -26,7 +26,7 @@ básicos do jsh, nosso shell. Estes arquivos têm algumas funcionalidades e estr
 pré-desenvolvidas. O que cada aluno deverá fazer é incrementá-los de acordo com o roteiro de
 atividades que se inicia a seguir:
 
-1. (1 ponto) Implemente o método exibirPrompt(), que escreve o prompt de linha de co-
+1. (1 ponto) Implemente o método exibirPrompt(), que escreve o prompt de linha de co
 mando do shell, que indica qual o usuário está utilizando e qual o diretório de trabalho atual.
 
 O prompt do nosso shell é da forma “login#UID:workdir>”. Como exemplo, se tivermos
